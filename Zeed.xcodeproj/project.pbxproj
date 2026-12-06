@@ -10,14 +10,14 @@
 		AD0000000000000000000003 /* PoingGodotAdMobDeps in Frameworks */ = {isa = PBXBuildFile; productRef = AD0000000000000000000002 /* PoingGodotAdMobDeps */; };
 
 		1F1575721F582BE20003B888 /* dylibs in Resources */ = {isa = PBXBuildFile; fileRef = 1F1575711F582BE20003B888 /* dylibs */; };
-		DEADBEEF2F582BE20003B888 /* .xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = DEADBEEF1F582BE20003B888 /* .xcframework */; };
+		DEADBEEF2F582BE20003B888 /* Zeed.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = DEADBEEF1F582BE20003B888 /* Zeed.xcframework */; };
 		
 		90B4C2B62680C7E90039117A /* dummy.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90B4C2B52680C7E90039117A /* dummy.swift */; };
 		1FF8DBB11FBA9DE1009DE660 /* dummy.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 1FF8DBB01FBA9DE1009DE660 /* dummy.cpp */; };
 		D07CD44E1C5D589C00B7FB28 /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D07CD44D1C5D589C00B7FB28 /* Images.xcassets */; };
         9039D3BE24C093AC0020482C /* MoltenVK.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 9039D3BD24C093AC0020482C /* MoltenVK.xcframework */; };
 		D0BCFE4618AEBDA2004A7AAE /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = D0BCFE4418AEBDA2004A7AAE /* InfoPlist.strings */; };
-		D0BCFE7818AEBFEB004A7AAE /* .pck in Resources */ = {isa = PBXBuildFile; fileRef = D0BCFE7718AEBFEB004A7AAE /* .pck */; };
+		D0BCFE7818AEBFEB004A7AAE /* Zeed.pck in Resources */ = {isa = PBXBuildFile; fileRef = D0BCFE7718AEBFEB004A7AAE /* Zeed.pck */; };
 		F965960D2BC2C3A800579C7E /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = F965960C2BC2C3A800579C7E /* PrivacyInfo.xcprivacy */; };
 		90DD2D9E24B36E8000717FE1 /* Launch Screen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 90DD2D9D24B36E8000717FE1 /* Launch Screen.storyboard */; };
 /* End PBXBuildFile section */
@@ -37,33 +37,33 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
-		1F1575711F582BE20003B888 /* dylibs */ = {isa = PBXFileReference; lastKnownFileType = folder; name = dylibs; path = "dylibs"; sourceTree = "<group>"; };
-		DEADBEEF1F582BE20003B888 /* .xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = Zeed; path = "Zeed.xcframework"; sourceTree = "<group>"; };
+		1F1575711F582BE20003B888 /* dylibs */ = {isa = PBXFileReference; lastKnownFileType = folder; name = dylibs; path = "Zeed/dylibs"; sourceTree = "<group>"; };
+		DEADBEEF1F582BE20003B888 /* Zeed.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = godot; path = "Zeed.xcframework"; sourceTree = "<group>"; };
 		
 		90B4C2AA2680BC560039117A /* dummy.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "dummy.h"; sourceTree = "<group>"; };
 		90B4C2B52680C7E90039117A /* dummy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "dummy.swift"; sourceTree = "<group>"; };
-		1FF4C1881F584E6300A41E41 /* .entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "Zeed.entitlements"; sourceTree = "<group>"; };
+		1FF4C1881F584E6300A41E41 /* Zeed.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "Zeed.entitlements"; sourceTree = "<group>"; };
 		1FF8DBB01FBA9DE1009DE660 /* dummy.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = dummy.cpp; sourceTree = "<group>"; };
         9039D3BD24C093AC0020482C /* MoltenVK.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = MoltenVK; path = MoltenVK.xcframework; sourceTree = "<group>"; };
 		D07CD44D1C5D589C00B7FB28 /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Images.xcassets; sourceTree = "<group>"; };
-		D0BCFE3418AEBDA2004A7AAE /* .app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Zeed.app"; sourceTree = BUILT_PRODUCTS_DIR; };
-		D0BCFE4318AEBDA2004A7AAE /* -Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Zeed-Info.plist"; sourceTree = "<group>"; };
+		D0BCFE3418AEBDA2004A7AAE /* Zeed.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Zeed.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		D0BCFE4318AEBDA2004A7AAE /* Zeed-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Zeed-Info.plist"; sourceTree = "<group>"; };
 		D0BCFE4518AEBDA2004A7AAE /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/InfoPlist.strings; sourceTree = "<group>"; };
-				D0BCFE7718AEBFEB004A7AAE /* .pck */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Zeed.pck"; sourceTree = "<group>"; };
+				D0BCFE7718AEBFEB004A7AAE /* Zeed.pck */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Zeed.pck"; sourceTree = "<group>"; };
 		F965960C2BC2C3A800579C7E /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		90DD2D9D24B36E8000717FE1 = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; path = "Launch Screen.storyboard"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 		589384010000000000000001 = {isa = PBXBuildFile; fileRef = 589384010000000000000002; };
-589384010000000000000002 = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = "poing-godot-admob-ads.release.xcframework"; path = "dylibs/addons/admob/ios/bin/ads/libs/poing-godot-admob-ads.release.xcframework"; sourceTree = "<group>"; };
+589384010000000000000002 = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = "poing-godot-admob-ads.release.xcframework"; path = "Zeed/dylibs/addons/admob/ios/bin/ads/libs/poing-godot-admob-ads.release.xcframework"; sourceTree = "<group>"; };
 589384010000000000000003 = {isa = PBXBuildFile; fileRef = 589384010000000000000004; };
-589384010000000000000004 = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = "AppTrackingTransparency.framework"; path = "System/Library/Frameworks/AppTrackingTransparency.framework"; sourceTree = "<group>"; };
+589384010000000000000004 = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = "AppTrackingTransparency.framework"; path = "AppTrackingTransparency.framework"; sourceTree = "<group>"; };
 589384010000000000000005 = {isa = PBXBuildFile; fileRef = 589384010000000000000006; };
-589384010000000000000006 = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = "JavaScriptCore.framework"; path = "System/Library/Frameworks/JavaScriptCore.framework"; sourceTree = "<group>"; };
+589384010000000000000006 = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = "JavaScriptCore.framework"; path = "JavaScriptCore.framework"; sourceTree = "<group>"; };
 589384010000000000000007 = {isa = PBXBuildFile; fileRef = 589384010000000000000008; };
-589384010000000000000008 = {isa = PBXFileReference; lastKnownFileType = file; name = "GADTMediumTemplateView.xib"; path = "addons/admob/ios/bin/ads/res/GADTMediumTemplateView.xib"; sourceTree = "<group>"; };
+589384010000000000000008 = {isa = PBXFileReference; lastKnownFileType = file; name = "GADTMediumTemplateView.xib"; path = "Zeed/addons/admob/ios/bin/ads/res/GADTMediumTemplateView.xib"; sourceTree = "<group>"; };
 589384010000000000000009 = {isa = PBXBuildFile; fileRef = 58938401000000000000000A; };
-58938401000000000000000A = {isa = PBXFileReference; lastKnownFileType = file; name = "GADTSmallTemplateView.xib"; path = "addons/admob/ios/bin/ads/res/GADTSmallTemplateView.xib"; sourceTree = "<group>"; };
+58938401000000000000000A = {isa = PBXFileReference; lastKnownFileType = file; name = "GADTSmallTemplateView.xib"; path = "Zeed/addons/admob/ios/bin/ads/res/GADTSmallTemplateView.xib"; sourceTree = "<group>"; };
 
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -73,7 +73,7 @@
 			files = (
 				AD0000000000000000000003 /* PoingGodotAdMobDeps in Frameworks */,
                 9039D3BE24C093AC0020482C /* MoltenVK.xcframework in Frameworks */,
-				DEADBEEF2F582BE20003B888 /* .xcframework */,
+				DEADBEEF2F582BE20003B888 /* Zeed.xcframework */,
 				
 				589384010000000000000001,
 589384010000000000000003,
@@ -88,8 +88,8 @@
 			isa = PBXGroup;
 			children = (
 				1F1575711F582BE20003B888 /* dylibs */,
-				D0BCFE7718AEBFEB004A7AAE /* .pck */,
-				D0BCFE4118AEBDA2004A7AAE /*  */,
+				D0BCFE7718AEBFEB004A7AAE /* Zeed.pck */,
+				D0BCFE4118AEBDA2004A7AAE /* Zeed */,
 				D0BCFE3618AEBDA2004A7AAE /* Frameworks */,
 				D0BCFE3518AEBDA2004A7AAE /* Products */,
 				F965960C2BC2C3A800579C7E /* PrivacyInfo.xcprivacy */,
@@ -101,7 +101,7 @@
 		D0BCFE3518AEBDA2004A7AAE /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				D0BCFE3418AEBDA2004A7AAE /* .app */,
+				D0BCFE3418AEBDA2004A7AAE /* Zeed.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -110,7 +110,7 @@
 			isa = PBXGroup;
 			children = (
                 9039D3BD24C093AC0020482C /* MoltenVK.xcframework */,
-				DEADBEEF1F582BE20003B888 /* .xcframework */,
+				DEADBEEF1F582BE20003B888 /* Zeed.xcframework */,
 				
 				589384010000000000000002,
 589384010000000000000004,
@@ -119,24 +119,24 @@
 			name = Frameworks;
 			sourceTree = "<group>";
 		};
-		D0BCFE4118AEBDA2004A7AAE /*  */ = {
+		D0BCFE4118AEBDA2004A7AAE /* Zeed */ = {
 			isa = PBXGroup;
 			children = (
 				90DD2D9D24B36E8000717FE1 /* Launch Screen.storyboard */,
-				1FF4C1881F584E6300A41E41 /* .entitlements */,
+				1FF4C1881F584E6300A41E41 /* Zeed.entitlements */,
 				D07CD44D1C5D589C00B7FB28 /* Images.xcassets */,
 				D0BCFE4218AEBDA2004A7AAE /* Supporting Files */,
 				1FF8DBB01FBA9DE1009DE660 /* dummy.cpp */,
 				90B4C2AA2680BC560039117A /* dummy.h */,
 				90B4C2B52680C7E90039117A /* dummy.swift */,
 			);
-			path = "";
+			path = "Zeed";
 			sourceTree = "<group>";
 		};
 		D0BCFE4218AEBDA2004A7AAE /* Supporting Files */ = {
 			isa = PBXGroup;
 			children = (
-				D0BCFE4318AEBDA2004A7AAE /* -Info.plist */,
+				D0BCFE4318AEBDA2004A7AAE /* Zeed-Info.plist */,
 				D0BCFE4418AEBDA2004A7AAE /* InfoPlist.strings */,
 			);
 			name = "Supporting Files";
@@ -160,9 +160,9 @@
 /* End XCSwiftPackageProductDependency section */
 
 /* Begin PBXNativeTarget section */
-		D0BCFE3318AEBDA2004A7AAE /*  */ = {
+		D0BCFE3318AEBDA2004A7AAE /* Zeed */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = D0BCFE7118AEBDA3004A7AAE /* Build configuration list for PBXNativeTarget "" */;
+			buildConfigurationList = D0BCFE7118AEBDA3004A7AAE /* Build configuration list for PBXNativeTarget "Zeed" */;
 			buildPhases = (
 				D0BCFE3018AEBDA2004A7AAE /* Sources */,
 				D0BCFE3118AEBDA2004A7AAE /* Frameworks */,
@@ -176,9 +176,9 @@
 			);
 			dependencies = (
 			);
-			name = Zeed;
+			name = "Zeed";
 			productName = "Zeed";
-			productReference = D0BCFE3418AEBDA2004A7AAE /* .app */;
+			productReference = D0BCFE3418AEBDA2004A7AAE /* Zeed.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -191,6 +191,7 @@
 				ORGANIZATIONNAME = GodotEngine;
 				TargetAttributes = {
 					D0BCFE3318AEBDA2004A7AAE = {
+						DevelopmentTeam = 1;
 						LastSwiftMigration = 1250;
 						ProvisioningStyle = Automatic;
 						SystemCapabilities = {
@@ -198,7 +199,7 @@
 					};
 				};
 			};
-			buildConfigurationList = D0BCFE2F18AEBDA2004A7AAE /* Build configuration list for PBXProject "" */;
+			buildConfigurationList = D0BCFE2F18AEBDA2004A7AAE /* Build configuration list for PBXProject "Zeed" */;
 			compatibilityVersion = "Xcode 3.2";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
@@ -214,7 +215,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				D0BCFE3318AEBDA2004A7AAE /*  */,
+				D0BCFE3318AEBDA2004A7AAE /* Zeed */,
 			);
 		};
 /* End PBXProject section */
@@ -225,7 +226,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				D07CD44E1C5D589C00B7FB28 /* Images.xcassets in Resources */,
-				D0BCFE7818AEBFEB004A7AAE /* .pck in Resources */,
+				D0BCFE7818AEBFEB004A7AAE /* Zeed.pck in Resources */,
 				90DD2D9E24B36E8000717FE1 /* Launch Screen.storyboard in Resources */,
 				D0BCFE4618AEBDA2004A7AAE /* InfoPlist.strings in Resources */,
 				F965960D2BC2C3A800579C7E /* PrivacyInfo.xcprivacy in Resources */,
@@ -353,11 +354,12 @@
 			buildSettings = {
 				ARCHS = "arm64";
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				CODE_SIGN_ENTITLEMENTS = "Zeed.entitlements";
+				CODE_SIGN_ENTITLEMENTS = "Zeed/Zeed.entitlements";
 				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = "Automatic";
 				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)";
-				INFOPLIST_FILE = "Zeed-Info.plist";
+				DEVELOPMENT_TEAM = 1;
+				INFOPLIST_FILE = "Zeed/Zeed-Info.plist";
                 IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -369,8 +371,8 @@
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.zeed.com;
 				INFOPLIST_KEY_CFBundleDisplayName = "Zeed";
-				PRODUCT_NAME = Zeed;
-				EXECUTABLE_NAME = Zeed;
+				PRODUCT_NAME = "Zeed";
+				EXECUTABLE_NAME = "Zeed";
 				MARKETING_VERSION = 0.4.0;
 				CURRENT_PROJECT_VERSION = 0.4.0;
 				PROVISIONING_PROFILE = "";
@@ -379,7 +381,7 @@
 				VALID_ARCHS = "arm64 x86_64";
 				WRAPPER_EXTENSION = app;
 				CLANG_ENABLE_MODULES = YES;
-				SWIFT_OBJC_BRIDGING_HEADER = "dummy.h";
+				SWIFT_OBJC_BRIDGING_HEADER = "Zeed/dummy.h";
 				SWIFT_VERSION = 5.0;
 			};
 			name = Debug;
@@ -389,11 +391,12 @@
 			buildSettings = {
 				ARCHS = "arm64";
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				CODE_SIGN_ENTITLEMENTS = "Zeed.entitlements";
+				CODE_SIGN_ENTITLEMENTS = "Zeed/Zeed.entitlements";
 				CODE_SIGN_IDENTITY = "Apple Distribution";
 				CODE_SIGN_STYLE = "Automatic";
 				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)";
-				INFOPLIST_FILE = "Zeed-Info.plist";
+				DEVELOPMENT_TEAM = 1;
+				INFOPLIST_FILE = "Zeed/Zeed-Info.plist";
                 IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -405,8 +408,8 @@
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.zeed.com;
 				INFOPLIST_KEY_CFBundleDisplayName = "Zeed";
-				PRODUCT_NAME = Zeed;
-				EXECUTABLE_NAME = Zeed;
+				PRODUCT_NAME = "Zeed";
+				EXECUTABLE_NAME = "Zeed";
 				MARKETING_VERSION = 0.4.0;
 				CURRENT_PROJECT_VERSION = 0.4.0;
 				PROVISIONING_PROFILE = "";
@@ -415,7 +418,7 @@
 				VALID_ARCHS = "arm64 x86_64";
 				WRAPPER_EXTENSION = app;
 				CLANG_ENABLE_MODULES = YES;
-				SWIFT_OBJC_BRIDGING_HEADER = "dummy.h";
+				SWIFT_OBJC_BRIDGING_HEADER = "Zeed/dummy.h";
 				SWIFT_VERSION = 5.0;
 			};
 			name = Release;
@@ -423,7 +426,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		D0BCFE2F18AEBDA2004A7AAE /* Build configuration list for PBXProject "" */ = {
+		D0BCFE2F18AEBDA2004A7AAE /* Build configuration list for PBXProject "Zeed" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				D0BCFE6F18AEBDA3004A7AAE /* Debug */,
@@ -432,7 +435,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;
 		};
-		D0BCFE7118AEBDA3004A7AAE /* Build configuration list for PBXNativeTarget "" */ = {
+		D0BCFE7118AEBDA3004A7AAE /* Build configuration list for PBXNativeTarget "Zeed" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				D0BCFE7218AEBDA3004A7AAE /* Debug */,

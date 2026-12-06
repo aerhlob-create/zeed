@@ -14,7 +14,7 @@
             buildForAnalyzing = "YES">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "D0BCFE3318AEBDA2004A7AAE"
+               BlueprintIdentifier = "A340BDFEBCA49239A941883D"
                BuildableName = "Zeed.app"
                BlueprintName = "Zeed"
                ReferencedContainer = "container:Zeed.xcodeproj">
@@ -32,7 +32,7 @@
       <MacroExpansion>
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "D0BCFE3318AEBDA2004A7AAE"
+               BlueprintIdentifier = "A340BDFEBCA49239A941883D"
                BuildableName = "Zeed.app"
                BlueprintName = "Zeed"
                ReferencedContainer = "container:Zeed.xcodeproj">
@@ -55,7 +55,7 @@
          runnableDebuggingMode = "0">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "D0BCFE3318AEBDA2004A7AAE"
+               BlueprintIdentifier = "A340BDFEBCA49239A941883D"
                BuildableName = "Zeed.app"
                BlueprintName = "Zeed"
                ReferencedContainer = "container:Zeed.xcodeproj">
@@ -76,7 +76,7 @@
          runnableDebuggingMode = "0">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "D0BCFE3318AEBDA2004A7AAE"
+               BlueprintIdentifier = "A340BDFEBCA49239A941883D"
                BuildableName = "Zeed.app"
                BlueprintName = "Zeed"
                ReferencedContainer = "container:Zeed.xcodeproj">

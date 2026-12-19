@@ -29,8 +29,7 @@
 				dstPath = "";
 				dstSubfolderSpec = 10;
 				files = (
-					58938401000000000000000D,
-
+					
 				);
 				name = "Embed Frameworks";
 				runOnlyForDeploymentPostprocessing = 0;
@@ -65,9 +64,6 @@
 589384010000000000000008 = {isa = PBXFileReference; lastKnownFileType = file; name = "GADTMediumTemplateView.xib"; path = "Zeed/addons/admob/ios/bin/ads/res/GADTMediumTemplateView.xib"; sourceTree = "<group>"; };
 589384010000000000000009 = {isa = PBXBuildFile; fileRef = 58938401000000000000000A; };
 58938401000000000000000A = {isa = PBXFileReference; lastKnownFileType = file; name = "GADTSmallTemplateView.xib"; path = "Zeed/addons/admob/ios/bin/ads/res/GADTSmallTemplateView.xib"; sourceTree = "<group>"; };
-58938401000000000000000B = {isa = PBXBuildFile; fileRef = 58938401000000000000000C; };
-58938401000000000000000C = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = "libterrain.ios.release.universal.framework"; path = "Zeed/dylibs/addons/terrain_3d/bin/libterrain.ios.release.universal.framework"; sourceTree = "<group>"; };
-58938401000000000000000D = {isa = PBXBuildFile; fileRef = 58938401000000000000000C; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
 
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -81,8 +77,7 @@
 				
 				589384010000000000000001,
 589384010000000000000003,
-589384010000000000000005,
-58938401000000000000000B
+589384010000000000000005
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -119,8 +114,7 @@
 				
 				589384010000000000000002,
 589384010000000000000004,
-589384010000000000000006,
-58938401000000000000000C
+589384010000000000000006
 			);
 			name = Frameworks;
 			sourceTree = "<group>";

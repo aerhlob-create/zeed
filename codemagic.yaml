@@ -41,3 +41,41 @@ workflows:
       - build/Zeed.ipa
       - build/xcodebuild.log
       - build/Zeed.xcresult
+  godot-engine-android:
+    name: Zeed Godot 4.7.2 (2 cores) Android
+    instance_type: mac_mini_m2
+    max_build_duration: 120
+    scripts:
+      - name: Get Godot 4.7.2 and apply fixes
+        script: |
+          set -euo pipefail
+          git clone --depth 1 -b 4.7.2-stable https://github.com/godotengine/godot.git godot
+          cd godot
+          echo "ZGlmZiAtLWdpdCBhL3NlcnZlcnMvcmVuZGVyaW5nL3JlbmRlcmVyX3JkL3N0b3JhZ2VfcmQvbWF0ZXJpYWxfc3RvcmFnZS5jcHAgYi9zZXJ2ZXJzL3JlbmRlcmluZy9yZW5kZXJlcl9yZC9zdG9yYWdlX3JkL21hdGVyaWFsX3N0b3JhZ2UuY3BwCmluZGV4IGQ0OTA2Yzk0NC4uNTI0ZjdiOGM5IDEwMDY0NAotLS0gYS9zZXJ2ZXJzL3JlbmRlcmluZy9yZW5kZXJlcl9yZC9zdG9yYWdlX3JkL21hdGVyaWFsX3N0b3JhZ2UuY3BwCisrKyBiL3NlcnZlcnMvcmVuZGVyaW5nL3JlbmRlcmVyX3JkL3N0b3JhZ2VfcmQvbWF0ZXJpYWxfc3RvcmFnZS5jcHAKQEAgLTI0NzUsNiArMjQ3NSwxMiBAQCB2b2lkIE1hdGVyaWFsU3RvcmFnZTo6bWF0ZXJpYWxfZnJlZShSSUQgcF9yaWQpIHsKIAltYXRlcmlhbF9zZXRfc2hhZGVyKHBfcmlkLCBSSUQoKSk7IC8vY2xlYW4gdXAgc2hhZGVyCiAJbWF0ZXJpYWwtPmRlcGVuZGVuY3kuZGVsZXRlZF9ub3RpZnkocF9yaWQpOwogCisJeworCQkvLyBCYWNrcG9ydCBvZiBnb2RvdGVuZ2luZS9nb2RvdCMxMjYzOTQgKGZpeGVzICMxMjUzMDkpOiB1bmxpbmsgdW5kZXIgdGhlIGxvY2suCisJCU11dGV4TG9jayBsb2NrKG1hdGVyaWFsX3VwZGF0ZV9saXN0X211dGV4KTsKKwkJbWF0ZXJpYWwtPnVwZGF0ZV9lbGVtZW50LnJlbW92ZV9mcm9tX2xpc3QoKTsKKwl9CisKIAltYXRlcmlhbF9vd25lci5mcmVlKHBfcmlkKTsKIH0KIApkaWZmIC0tZ2l0IGEvc2VydmVycy9yZW5kZXJpbmcvcmVuZGVyaW5nX3NlcnZlcl9kZWZhdWx0LmNwcCBiL3NlcnZlcnMvcmVuZGVyaW5nL3JlbmRlcmluZ19zZXJ2ZXJfZGVmYXVsdC5jcHAKaW5kZXggNDliODBiMTBiLi41ZmY1OGUwOTkgMTAwNjQ0Ci0tLSBhL3NlcnZlcnMvcmVuZGVyaW5nL3JlbmRlcmluZ19zZXJ2ZXJfZGVmYXVsdC5jcHAKKysrIGIvc2VydmVycy9yZW5kZXJpbmcvcmVuZGVyaW5nX3NlcnZlcl9kZWZhdWx0LmNwcApAQCAtMjk3LDYgKzI5NywxNCBAQCB2b2lkIFJlbmRlcmluZ1NlcnZlckRlZmF1bHQ6OmZpbmlzaCgpIHsKIAkJCXNlcnZlcl90YXNrX2lkID0gV29ya2VyVGhyZWFkUG9vbDo6SU5WQUxJRF9UQVNLX0lEOwogCQl9CiAJCXNlcnZlcl90aHJlYWQgPSBUaHJlYWQ6Ok1BSU5fSUQ7CisKKyNpZmRlZiBSRF9FTkFCTEVECisJCS8vIEJhY2twb3J0IG9mIGdvZG90ZW5naW5lL2dvZG90IzEyNjM1MCAoZml4ZXMgIzExOTAwMCwgIzEyNDc5OSk6IHRoZSByZW5kZXIgdGhyZWFkIGlzIGdvbmUsIHRha2UgdGhlIGRldmljZSBiYWNrLgorCQlSZW5kZXJpbmdEZXZpY2UgKnJkID0gUmVuZGVyaW5nRGV2aWNlOjpnZXRfc2luZ2xldG9uKCk7CisJCWlmIChyZCkgeworCQkJcmQtPm1ha2VfY3VycmVudCgpOworCQl9CisjZW5kaWYgLy8gUkRfRU5BQkxFRAogCX0gZWxzZSB7CiAJCV9maW5pc2goKTsKIAl9CmRpZmYgLS1naXQgYS9zZXJ2ZXJzL3JlbmRlcmluZy9yZW5kZXJpbmdfc2VydmVyX2RlZmF1bHQuaCBiL3NlcnZlcnMvcmVuZGVyaW5nL3JlbmRlcmluZ19zZXJ2ZXJfZGVmYXVsdC5oCmluZGV4IDMwZDUyZDhlOC4uMTVmYTJkNTliIDEwMDY0NAotLS0gYS9zZXJ2ZXJzL3JlbmRlcmluZy9yZW5kZXJpbmdfc2VydmVyX2RlZmF1bHQuaAorKysgYi9zZXJ2ZXJzL3JlbmRlcmluZy9yZW5kZXJpbmdfc2VydmVyX2RlZmF1bHQuaApAQCAtMjExLDcgKzIxMSwyMCBAQCBwdWJsaWM6CiAJfQogCiAJLy90aGVzZSBnbyBwYXNzLXRocm91Z2gsIGFzIHRoZXkgY2FuIGJlIGNhbGxlZCBmcm9tIGFueSB0aHJlYWQKLQlGVU5DUklEVEVYMSh0ZXh0dXJlXzJkLCBjb25zdCBSZWY8SW1hZ2U+ICYpCisJLy8gWmVlZDogc2FtZSBzbmFwc2hvdCBmb3IgY3JlYXRpb24uIE1hdHRlcnMgZm9yIHJlbmRlcmVycyB0aGF0IGNhbm5vdCBjcmVhdGUgcmVzb3VyY2VzIG9uIGFueSB0aHJlYWQgKEdMRVMzLCAjMTI2MTA5KS4KKwl2aXJ0dWFsIFJJRCB0ZXh0dXJlXzJkX2NyZWF0ZShjb25zdCBSZWY8SW1hZ2U+ICZwX2ltYWdlKSBvdmVycmlkZSB7CisJCVJJRCByZXQgPSBSU0c6OnRleHR1cmVfc3RvcmFnZS0+dGV4dHVyZV9hbGxvY2F0ZSgpOworCQlpZiAoVGhyZWFkOjpnZXRfY2FsbGVyX2lkKCkgPT0gc2VydmVyX3RocmVhZCB8fCBSU0c6OnJhc3Rlcml6ZXItPmNhbl9jcmVhdGVfcmVzb3VyY2VzX2FzeW5jKCkpIHsKKwkJCVJTRzo6dGV4dHVyZV9zdG9yYWdlLT50ZXh0dXJlXzJkX2luaXRpYWxpemUocmV0LCBwX2ltYWdlKTsKKwkJfSBlbHNlIHsKKwkJCVJlZjxJbWFnZT4gc25hcHNob3Q7CisJCQlpZiAocF9pbWFnZS5pc192YWxpZCgpKSB7CisJCQkJc25hcHNob3QgPSBwX2ltYWdlLT5kdXBsaWNhdGUoKTsKKwkJCX0KKwkJCWNvbW1hbmRfcXVldWUucHVzaChSU0c6OnRleHR1cmVfc3RvcmFnZSwgJlJlbmRlcmVyVGV4dHVyZVN0b3JhZ2U6OnRleHR1cmVfMmRfaW5pdGlhbGl6ZSwgcmV0LCBzbmFwc2hvdCk7CisJCX0KKwkJcmV0dXJuIHJldDsKKwl9CiAJRlVOQ1JJRFRFWDIodGV4dHVyZV8yZF9sYXllcmVkLCBjb25zdCBWZWN0b3I8UmVmPEltYWdlPj4gJiwgUlNFOjpUZXh0dXJlTGF5ZXJlZFR5cGUpCiAJRlVOQ1JJRFRFWDYodGV4dHVyZV8zZCwgSW1hZ2U6OkZvcm1hdCwgaW50LCBpbnQsIGludCwgYm9vbCwgY29uc3QgVmVjdG9yPFJlZjxJbWFnZT4+ICYpCiAJRlVOQ1JJRFRFWDModGV4dHVyZV9leHRlcm5hbCwgaW50LCBpbnQsIHVpbnQ2NF90KQpAQCAtMjI0LDcgKzIzNywyMCBAQCBwdWJsaWM6CiAJfQogCiAJLy90aGVzZSBnbyB0aHJvdWdoIGNvbW1hbmQgcXVldWUgaWYgdGhleSBhcmUgaW4gYW5vdGhlciB0aHJlYWQKLQlGVU5DMyh0ZXh0dXJlXzJkX3VwZGF0ZSwgUklELCBjb25zdCBSZWY8SW1hZ2U+ICYsIGludCkKKwkvLyBCYWNrcG9ydCBvZiBnb2RvdGVuZ2luZS9nb2RvdCMxMjUzMjQgKGZpeGVzICMxMjIyMDYpOiBxdWV1ZSBhIHNuYXBzaG90LCB0aGUgY2FsbGVyIG1heSBrZWVwIGVkaXRpbmcgaXRzIEltYWdlIChmb250IGF0bGFzKS4KKwl2aXJ0dWFsIHZvaWQgdGV4dHVyZV8yZF91cGRhdGUoUklEIHBfdGV4dHVyZSwgY29uc3QgUmVmPEltYWdlPiAmcF9pbWFnZSwgaW50IHBfbGF5ZXIpIG92ZXJyaWRlIHsKKwkJV1JJVEVfQUNUSU9OCisJCWlmIChBU1lOQ19DT05EX1BVU0gpIHsKKwkJCVJlZjxJbWFnZT4gc25hcHNob3Q7CisJCQlpZiAocF9pbWFnZS5pc192YWxpZCgpKSB7CisJCQkJc25hcHNob3QgPSBwX2ltYWdlLT5kdXBsaWNhdGUoKTsKKwkJCX0KKwkJCWNvbW1hbmRfcXVldWUucHVzaChSU0c6OnRleHR1cmVfc3RvcmFnZSwgJlJlbmRlcmVyVGV4dHVyZVN0b3JhZ2U6OnRleHR1cmVfMmRfdXBkYXRlLCBwX3RleHR1cmUsIHNuYXBzaG90LCBwX2xheWVyKTsKKwkJfSBlbHNlIHsKKwkJCWNvbW1hbmRfcXVldWUuZmx1c2hfaWZfcGVuZGluZygpOworCQkJUlNHOjp0ZXh0dXJlX3N0b3JhZ2UtPnRleHR1cmVfMmRfdXBkYXRlKHBfdGV4dHVyZSwgcF9pbWFnZSwgcF9sYXllcik7CisJCX0KKwl9CiAJRlVOQzIodGV4dHVyZV8zZF91cGRhdGUsIFJJRCwgY29uc3QgVmVjdG9yPFJlZjxJbWFnZT4+ICYpCiAJRlVOQzQodGV4dHVyZV9leHRlcm5hbF91cGRhdGUsIFJJRCwgaW50LCBpbnQsIHVpbnQ2NF90KQogCUZVTkMyKHRleHR1cmVfcHJveHlfdXBkYXRlLCBSSUQsIFJJRCkK" | base64 --decode > zeed_2core.patch
+          git apply --check zeed_2core.patch
+          git apply zeed_2core.patch
+          git diff --stat
+      - name: Install tools
+        script: |
+          set -euo pipefail
+          python3 -m venv "$HOME/sconsenv"
+          "$HOME/sconsenv/bin/pip" install scons
+          export ANDROID_HOME="${ANDROID_HOME:-$ANDROID_SDK_ROOT}"
+          yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "ndk;29.0.14206865" > /dev/null
+          cd godot
+          python3 misc/scripts/install_swappy_android.py
+      - name: Build engine
+        script: |
+          set -euo pipefail
+          export ANDROID_HOME="${ANDROID_HOME:-$ANDROID_SDK_ROOT}"
+          cd godot
+          for ARCH in arm64 arm32; do
+            "$HOME/sconsenv/bin/scons" platform=android target=template_release arch=$ARCH production=yes swappy=yes scu_build=yes debug_symbols=no
+          done
+          mkdir -p ../engine
+          cp platform/android/java/lib/libs/release/arm64-v8a/libgodot_android.so ../engine/arm64-v8a_libgodot_android.so
+          cp platform/android/java/lib/libs/release/armeabi-v7a/libgodot_android.so ../engine/armeabi-v7a_libgodot_android.so
+          ls -la ../engine
+          cd ../engine && zip -9 zeed_engine_android.zip *.so
+    artifacts:
+      - engine/zeed_engine_android.zip

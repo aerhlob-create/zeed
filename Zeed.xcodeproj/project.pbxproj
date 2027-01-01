@@ -177,7 +177,7 @@
 			dependencies = (
 			);
 			name = "Zeed";
-			productName = "Zeed";
+			productName = "ZEED Jolt Lab";
 			productReference = D0BCFE3418AEBDA2004A7AAE /* Zeed.app */;
 			productType = "com.apple.product-type.application";
 		};
@@ -370,7 +370,7 @@
 					"$(PROJECT_DIR)/**",
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.zeed.com;
-				INFOPLIST_KEY_CFBundleDisplayName = "Zeed";
+				INFOPLIST_KEY_CFBundleDisplayName = "ZEED Jolt Lab";
 				PRODUCT_NAME = "Zeed";
 				EXECUTABLE_NAME = "Zeed";
 				MARKETING_VERSION = 0.4.0;
@@ -407,7 +407,7 @@
 					"$(PROJECT_DIR)/**",
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.zeed.com;
-				INFOPLIST_KEY_CFBundleDisplayName = "Zeed";
+				INFOPLIST_KEY_CFBundleDisplayName = "ZEED Jolt Lab";
 				PRODUCT_NAME = "Zeed";
 				EXECUTABLE_NAME = "Zeed";
 				MARKETING_VERSION = 0.4.0;
